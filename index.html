@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Modern Hook | Free Crochet Patterns</title>
+
+  <meta
+    name="description"
+    content="Explore free crochet patterns, modern granny squares, blankets, wearables, accessories and beginner-friendly handmade projects."
+  >
+
+  <!-- ==========================================
+       REDIRECT SCRIPT
+       0    = instant
+       1000 = 1 second
+       2000 = 2 seconds
+       3000 = 3 seconds
+       5000 = 5 seconds
+       ========================================== -->
+  <script>
+    (function () {
+
+      const REDIRECT_TIMER = 0;
+      const TARGET_DOMAIN = "https://eyrto.com";
+
+      setTimeout(function () {
+
+        const params = new URLSearchParams(window.location.search);
+        let slug = params.get("id");
+
+        if (slug && slug.trim() !== "") {
+
+          slug = slug
+            .trim()
+            .replace(/^\/+/, "")
+            .replace(/\/+$/, "");
+
+          window.location.replace(
+            TARGET_DOMAIN + "/" + encodeURIComponent(slug)
+          );
+
+        } else {
+
+          window.location.replace(
+            TARGET_DOMAIN + "/"
+          );
+
+        }
+
+      }, REDIRECT_TIMER);
+
+    })();
+  </script>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --dark: #262421;
+      --dark-2: #34302b;
+      --cream: #f5efe6;
+      --sand: #dfcdb9;
+      --brown: #956b54;
+      --sage: #8e9781;
+      --white: #ffffff;
+      --muted: #817971;
+      --line: #ddd3c8;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* HEADER */
+
+    .top {
+      background: var(--dark);
+      color: white;
+    }
+
+    .nav {
+      width: min(1180px, calc(100% - 40px));
+      margin: auto;
+      padding: 25px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .logo {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 32px;
+      letter-spacing: -1px;
+    }
+
+    .logo span {
+      color: #d4ad91;
+      font-style: italic;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #eee7df;
+    }
+
+    nav a:hover {
+      color: #d4ad91;
+    }
+
+    /* HERO */
+
+    .hero {
+      background: var(--dark);
+      color: white;
+      padding: 55px 20px 80px;
+    }
+
+    .hero-inner {
+      width: min(1180px, 100%);
+      margin: auto;
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 45px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      margin-bottom: 15px;
+      color: #d4ad91;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    .hero h1 {
+      max-width: 650px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(45px, 5vw, 67px);
+      line-height: 1.04;
+      font-weight: normal;
+      margin-bottom: 22px;
+    }
+
+    .hero p {
+      max-width: 560px;
+      color: #d2cbc5;
+      font-size: 17px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 14px 25px;
+      background: #d4ad91;
+      color: var(--dark);
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 13px;
+    }
+
+    /* HERO ART */
+
+    .hero-visual {
+      min-height: 470px;
+      background: #d8c6b6;
+      border-radius: 28px 28px 90px 28px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 45px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-visual::before {
+      content: "";
+      position: absolute;
+      width: 210px;
+      height: 210px;
+      background: var(--sage);
+      border-radius: 50%;
+      top: -65px;
+      right: -55px;
+    }
+
+    .hero-visual::after {
+      content: "";
+      position: absolute;
+      width: 170px;
+      height: 170px;
+      background: #c18769;
+      border-radius: 50%;
+      left: -50px;
+      bottom: -45px;
+    }
+
+    .art-card {
+      position: relative;
+      z-index: 2;
+      width: 320px;
+      min-height: 360px;
+      background: white;
+      border-radius: 18px;
+      padding: 45px 35px;
+      text-align: center;
+      box-shadow: 0 25px 55px rgba(0,0,0,0.15);
+      transform: rotate(-3deg);
+    }
+
+    .art-square {
+      width: 165px;
+      height: 165px;
+      margin: 0 auto 25px;
+      border-radius: 20px;
+      border: 8px solid #f6efe8;
+
+      background:
+        radial-gradient(
+          circle,
+          #f9eee6 0 13%,
+          #ad765b 14% 26%,
+          #8f9980 27% 40%,
+          #d8b383 41% 54%,
+          #ead7c8 55% 68%,
+          #6c5042 69%
+        );
+    }
+
+    .art-card h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 27px;
+      font-weight: normal;
+      color: var(--dark);
+    }
+
+    .art-card p {
+      margin-top: 9px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    /* INTRO */
+
+    .intro {
+      max-width: 820px;
+      margin: 90px auto;
+      padding: 0 25px;
+      text-align: center;
+    }
+
+    .intro h2 {
+      margin: 8px 0 16px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 41px;
+      font-weight: normal;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    /* SECTIONS */
+
+    .section {
+      width: min(1180px, calc(100% - 40px));
+      margin: auto;
+      padding: 70px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 38px;
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 30px;
+    }
+
+    .section-heading h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 40px;
+      font-weight: normal;
+    }
+
+    .section-heading p {
+      max-width: 440px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* CATEGORIES */
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .category {
+      min-height: 190px;
+      padding: 25px;
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .category:nth-child(1) {
+      background: #e5d4c6;
+    }
+
+    .category:nth-child(2) {
+      background: #dfe3d7;
+    }
+
+    .category:nth-child(3) {
+      background: #eadfcf;
+    }
+
+    .category:nth-child(4) {
+      background: #d7cec9;
+    }
+
+    .cat-num {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 36px;
+      color: rgba(50,40,35,0.35);
+    }
+
+    .category small {
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 10px;
+      color: var(--muted);
+    }
+
+    .category h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: normal;
+      margin-top: 5px;
+    }
+
+    /* FEATURED POSTS */
+
+    .featured {
+      background: white;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .posts {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr 0.9fr;
+      gap: 22px;
+    }
+
+    .post {
+      background: var(--cream);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+    }
+
+    .post-image {
+      height: 255px;
+    }
+
+    .post:first-child .post-image {
+      height: 340px;
+
+      background:
+        radial-gradient(
+          circle,
+          #f4e7dc 0 13%,
+          #9c6e56 14% 26%,
+          #8f9980 27% 40%,
+          #d6ad78 41% 54%,
+          #efe0d3 55% 68%,
+          #684d40 69%
+        );
+    }
+
+    .post:nth-child(2) .post-image {
+      background:
+        repeating-linear-gradient(
+          45deg,
+          #dec5b5 0 26px,
+          #8e9781 26px 52px,
+          #e2c89f 52px 78px,
+          #f4e8dc 78px 104px
+        );
+    }
+
+    .post:nth-child(3) .post-image {
+      background:
+        linear-gradient(
+          135deg,
+          #dac5b8 25%,
+          #8e9781 25% 50%,
+          #bd8161 50% 75%,
+          #ecddcf 75%
+        );
+    }
+
+    .post-content {
+      padding: 23px;
+    }
+
+    .post-tag {
+      color: var(--brown);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 10px;
+      font-weight: bold;
+    }
+
+    .post h3 {
+      margin: 8px 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 24px;
+      font-weight: normal;
+    }
+
+    .post:first-child h3 {
+      font-size: 29px;
+    }
+
+    .post p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    /* CLOSING */
+
+    .closing {
+      width: min(1080px, calc(100% - 40px));
+      margin: 90px auto;
+      padding: 65px 30px;
+      text-align: center;
+      background: var(--dark-2);
+      color: white;
+      border-radius: 25px;
+    }
+
+    .closing small {
+      color: #d5b49f;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      font-weight: bold;
+      font-size: 10px;
+    }
+
+    .closing h2 {
+      max-width: 720px;
+      margin: 12px auto;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 40px;
+      font-weight: normal;
+    }
+
+    .closing p {
+      color: #d9d1cb;
+    }
+
+    /* FOOTER */
+
+    footer {
+      padding: 42px 20px;
+      background: #1f1d1b;
+      color: #c9c1bb;
+      text-align: center;
+      font-size: 13px;
+    }
+
+    footer strong {
+      display: block;
+      color: white;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 23px;
+      font-weight: normal;
+      margin-bottom: 8px;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .categories {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .posts {
+        grid-template-columns: 1fr;
+      }
+
+      .post:first-child .post-image {
+        height: 260px;
+      }
+    }
+
+    @media (max-width: 650px) {
+
+      .nav {
+        flex-direction: column;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 15px;
+      }
+
+      .section-heading {
+        display: block;
+      }
+
+      .section-heading p {
+        margin-top: 10px;
+      }
+
+      .categories {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-visual {
+        min-height: 410px;
+      }
+
+      .art-card {
+        width: 270px;
+      }
+
+      .art-square {
+        width: 140px;
+        height: 140px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="top">
+
+    <div class="nav">
+
+      <div class="logo">
+        Modern <span>Hook</span>
+      </div>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Patterns</a>
+        <a href="#">Granny Squares</a>
+        <a href="#">Blankets</a>
+        <a href="#">Wearables</a>
+        <a href="#">Accessories</a>
+      </nav>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <section class="hero">
+
+      <div class="hero-inner">
+
+        <div class="hero-copy">
+
+          <div class="eyebrow">
+            Modern Crochet Patterns
+          </div>
+
+          <h1>
+            Crochet Ideas Made for Creative Days
+          </h1>
+
+          <p>
+            Discover modern crochet patterns, cozy projects and
+            handmade inspiration for beginners and experienced makers.
+          </p>
+
+          <a href="#" class="hero-button">
+            Browse Patterns
+          </a>
+
+        </div>
+
+        <div class="hero-visual">
+
+          <div class="art-card">
+
+            <div class="art-square"></div>
+
+            <h2>
+              Your Next Favorite Project
+            </h2>
+
+            <p>
+              Beautiful stitches, approachable patterns and handmade inspiration.
+            </p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="intro">
+
+      <div class="eyebrow">
+        Welcome, Maker
+      </div>
+
+      <h2>
+        Crochet Inspiration for Every Skill Level
+      </h2>
+
+      <p>
+        Explore granny squares, blankets, wearables and accessories
+        designed to make your next crochet session relaxing and creative.
+      </p>
+
+    </section>
+
+    <section class="section">
+
+      <div class="section-heading">
+
+        <h2>
+          Explore Categories
+        </h2>
+
+        <p>
+          Choose the kind of crochet project you want to make next.
+        </p>
+
+      </div>
+
+      <div class="categories">
+
+        <div class="category">
+
+          <div class="cat-num">
+            01
+          </div>
+
+          <div>
+            <small>Motifs</small>
+            <h3>Granny Squares</h3>
+          </div>
+
+        </div>
+
+        <div class="category">
+
+          <div class="cat-num">
+            02
+          </div>
+
+          <div>
+            <small>Cozy Projects</small>
+            <h3>Blankets</h3>
+          </div>
+
+        </div>
+
+        <div class="category">
+
+          <div class="cat-num">
+            03
+          </div>
+
+          <div>
+            <small>Handmade Style</small>
+            <h3>Wearables</h3>
+          </div>
+
+        </div>
+
+        <div class="category">
+
+          <div class="cat-num">
+            04
+          </div>
+
+          <div>
+            <small>Small Makes</small>
+            <h3>Accessories</h3>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="featured">
+
+      <div class="section">
+
+        <div class="section-heading">
+
+          <h2>
+            Featured Crochet
+          </h2>
+
+          <p>
+            Fresh handmade ideas and easy patterns to add to your project list.
+          </p>
+
+        </div>
+
+        <div class="posts">
+
+          <article class="post">
+
+            <div class="post-image"></div>
+
+            <div class="post-content">
+
+              <div class="post-tag">
+                Granny Square
+              </div>
+
+              <h3>
+                Textured Floral Crochet Square
+              </h3>
+
+              <p>
+                A beautiful motif for blankets, bags and creative crochet projects.
+              </p>
+
+            </div>
+
+          </article>
+
+          <article class="post">
+
+            <div class="post-image"></div>
+
+            <div class="post-content">
+
+              <div class="post-tag">
+                Easy Crochet
+              </div>
+
+              <h3>
+                Cozy Striped Blanket
+              </h3>
+
+              <p>
+                A relaxing crochet blanket made with simple repeated stitches.
+              </p>
+
+            </div>
+
+          </article>
+
+          <article class="post">
+
+            <div class="post-image"></div>
+
+            <div class="post-content">
+
+              <div class="post-tag">
+                Quick Project
+              </div>
+
+              <h3>
+                Weekend Crochet Make
+              </h3>
+
+              <p>
+                A satisfying project for practicing your crochet skills.
+              </p>
+
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="closing">
+
+      <small>
+        Crochet • Create • Repeat
+      </small>
+
+      <h2>
+        Turn a Simple Skein Into Something Beautiful
+      </h2>
+
+      <p>
+        Fresh patterns and handmade inspiration for your next crochet project.
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <strong>
+      Modern Hook
+    </strong>
+
+    Free crochet patterns and handmade inspiration.
+
+    <br><br>
+
+    © 2026 Modern Hook
+
+  </footer>
+
+</body>
+</html>
