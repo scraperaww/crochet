@@ -4,10 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Hook & Bloom | Free Crochet Patterns</title>
+  <title>Hook & Thread | Free Crochet Patterns</title>
 
-  <meta name="description"
-        content="Discover free crochet patterns, granny squares, doilies, blankets, wearables and beautiful handmade crochet inspiration.">
+  <meta
+    name="description"
+    content="Free crochet patterns, granny squares, doilies, blankets, accessories and creative handmade inspiration."
+  >
 
   <style>
     * {
@@ -17,16 +19,18 @@
     }
 
     :root {
-      --ink: #302b2a;
-      --cream: #fffaf5;
-      --peach: #efc8b6;
-      --rose: #c9827d;
-      --sage: #9baa91;
-      --sage-light: #e6ecdf;
-      --gold: #d4ad69;
+      --cream: #fffaf4;
       --white: #ffffff;
-      --muted: #716967;
-      --line: #eee4dd;
+      --teal: #3f6d6a;
+      --teal-dark: #294b49;
+      --peach: #dc9a7d;
+      --peach-light: #f0d4c4;
+      --sage: #a5b49d;
+      --sage-light: #e1e8dc;
+      --sand: #eadbc5;
+      --ink: #303536;
+      --muted: #737978;
+      --line: #e7ded5;
     }
 
     html {
@@ -45,32 +49,59 @@
       text-decoration: none;
     }
 
-    /* HEADER */
-
     header {
-      background: rgba(255, 250, 245, 0.96);
+      background: var(--cream);
       border-bottom: 1px solid var(--line);
     }
 
-    .header-wrap {
-      max-width: 1200px;
+    .nav-wrap {
+      max-width: 1180px;
       margin: auto;
       padding: 22px 25px;
+
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 30px;
     }
 
-    .logo {
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 30px;
-      font-weight: bold;
-      letter-spacing: -1px;
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 13px;
     }
 
-    .logo span {
-      color: var(--rose);
+    .brand-mark {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+
+      background:
+        radial-gradient(
+          circle,
+          #fff8ee 0 12%,
+          #dc9a7d 13% 24%,
+          #3f6d6a 25% 38%,
+          #eadbc5 39% 52%,
+          #a5b49d 53% 64%,
+          #fff 65%
+        );
+
+      border: 4px solid white;
+
+      box-shadow:
+        0 4px 14px rgba(40,70,65,.10);
+    }
+
+    .brand-name {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 29px;
+      font-weight: bold;
+      color: var(--teal-dark);
+    }
+
+    .brand-name span {
+      color: var(--peach);
       font-style: italic;
       font-weight: normal;
     }
@@ -79,478 +110,541 @@
       display: flex;
       gap: 27px;
       align-items: center;
-      font-size: 14px;
-      font-weight: 600;
-    }
 
-    nav a {
-      transition: color .2s ease;
+      font-size: 14px;
+      font-weight: bold;
     }
 
     nav a:hover {
-      color: var(--rose);
+      color: var(--peach);
     }
-
-    .nav-button {
-      background: var(--ink);
-      color: white;
-      padding: 10px 18px;
-      border-radius: 30px;
-    }
-
-    nav .nav-button:hover {
-      color: white;
-      background: var(--rose);
-    }
-
-    /* HERO */
 
     .hero {
-      max-width: 1200px;
-      margin: 45px auto 25px;
-      padding: 0 25px;
+      max-width: 1180px;
+      margin: auto;
+      padding: 52px 25px 35px;
     }
 
-    .hero-shell {
-      min-height: 560px;
-      border-radius: 34px;
-      overflow: hidden;
-      background: var(--white);
+    .hero-layout {
+      min-height: 550px;
+
       display: grid;
       grid-template-columns: 1.05fr .95fr;
-      box-shadow: 0 18px 60px rgba(66, 50, 45, .08);
+
+      border-radius: 32px;
+      overflow: hidden;
+
+      background: white;
+
+      box-shadow:
+        0 20px 55px rgba(40,60,55,.07);
     }
 
     .hero-copy {
-      padding: 75px 65px;
+      padding: 75px 64px;
+
       display: flex;
       flex-direction: column;
       justify-content: center;
     }
 
-    .kicker {
-      text-transform: uppercase;
-      letter-spacing: 3px;
+    .eyebrow {
+      margin-bottom: 16px;
+
+      color: var(--peach);
+
       font-size: 11px;
       font-weight: bold;
-      color: var(--rose);
-      margin-bottom: 17px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
     }
 
     .hero h1 {
+      max-width: 610px;
+
       font-family: Georgia, "Times New Roman", serif;
-      font-size: 61px;
-      line-height: 1.02;
+      font-size: 60px;
       font-weight: normal;
-      margin-bottom: 24px;
+      line-height: 1.05;
+
+      color: var(--teal-dark);
+
+      margin-bottom: 22px;
     }
 
-    .hero h1 em {
-      color: var(--rose);
-      font-weight: normal;
-    }
-
-    .hero p {
-      max-width: 540px;
-      font-size: 17px;
+    .hero-copy p {
+      max-width: 550px;
       color: var(--muted);
+      font-size: 17px;
     }
 
     .hero-actions {
-      display: flex;
-      gap: 12px;
       margin-top: 30px;
+
+      display: flex;
       flex-wrap: wrap;
+      gap: 12px;
     }
 
-    .btn {
+    .button {
       display: inline-block;
       padding: 14px 24px;
+
       border-radius: 30px;
+
       font-size: 14px;
       font-weight: bold;
     }
 
-    .btn-dark {
-      background: var(--ink);
+    .button-primary {
+      background: var(--teal-dark);
       color: white;
     }
 
-    .btn-soft {
+    .button-light {
       background: var(--sage-light);
-      color: var(--ink);
+      color: var(--teal-dark);
     }
-
-    /* CROCHET ART */
 
     .hero-art {
       position: relative;
-      overflow: hidden;
-      background:
-        radial-gradient(circle at 25% 22%, rgba(255,255,255,.7) 0 5%, transparent 6%),
-        radial-gradient(circle at 82% 20%, rgba(255,255,255,.65) 0 7%, transparent 8%),
-        linear-gradient(145deg, #e7d6cb, #c7d1bb);
+
+      min-height: 550px;
+
       display: flex;
       align-items: center;
       justify-content: center;
-      min-height: 560px;
-    }
 
-    .hero-art::before,
-    .hero-art::after {
-      content: "";
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(1px);
+      padding: 45px;
+
+      overflow: hidden;
+
+      background:
+        linear-gradient(
+          145deg,
+          #edd3c5,
+          #d9e3d5
+        );
     }
 
     .hero-art::before {
-      width: 230px;
-      height: 230px;
-      background: rgba(239, 200, 182, .7);
-      top: -65px;
-      right: -50px;
+      content: "";
+
+      position: absolute;
+
+      width: 340px;
+      height: 340px;
+
+      top: -110px;
+      right: -90px;
+
+      border-radius: 50%;
+
+      background:
+        rgba(255,255,255,.38);
     }
 
     .hero-art::after {
-      width: 180px;
-      height: 180px;
-      background: rgba(255,255,255,.5);
-      bottom: -65px;
-      left: -35px;
+      content: "";
+
+      position: absolute;
+
+      width: 250px;
+      height: 250px;
+
+      left: -65px;
+      bottom: -70px;
+
+      border-radius: 50%;
+
+      background:
+        rgba(63,109,106,.12);
     }
 
-    .crochet-frame {
-      width: 360px;
-      height: 420px;
+    .crochet-card {
       position: relative;
       z-index: 2;
-      background: rgba(255,255,255,.9);
-      border-radius: 180px 180px 28px 28px;
-      padding: 55px 35px 35px;
-      box-shadow: 0 25px 55px rgba(63, 48, 42, .18);
+
+      width: 340px;
+
+      padding: 27px;
+
+      background: white;
+
+      border-radius:
+        26px 26px 80px 26px;
+
+      box-shadow:
+        0 30px 60px rgba(40,60,55,.15);
+
+      transform: rotate(2deg);
+    }
+
+    .crochet-art {
+      width: 100%;
+      aspect-ratio: 1;
+
+      border-radius: 18px;
+
+      background:
+        radial-gradient(
+          circle,
+          #fff9ef 0 10%,
+          #deb076 11% 19%,
+          #dc9a7d 20% 29%,
+          #3f6d6a 30% 40%,
+          #f0d4c4 41% 51%,
+          #a5b49d 52% 62%,
+          #fff5e8 63% 71%,
+          #3f6d6a 72% 81%,
+          #fff 82%
+        );
+
+      border: 9px solid white;
+
+      box-shadow:
+        inset 0 0 0 1px var(--line);
+    }
+
+    .crochet-card h2 {
+      margin-top: 20px;
+
+      color: var(--teal-dark);
+
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: normal;
+    }
+
+    .crochet-card p {
+      margin-top: 7px;
+
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .intro {
+      max-width: 820px;
+      margin: auto;
+
+      padding: 85px 25px;
+
       text-align: center;
     }
 
-    .granny-square {
-      width: 190px;
-      height: 190px;
-      margin: 0 auto 28px;
-      border-radius: 30px;
-      transform: rotate(7deg);
-      background:
-        radial-gradient(circle,
-          #fff7ec 0 12%,
-          #d4ad69 13% 22%,
-          #c9827d 23% 34%,
-          #9baa91 35% 47%,
-          #efc8b6 48% 61%,
-          #fff7ec 62% 73%,
-          #74625b 74%);
-      border: 10px solid white;
-      box-shadow: 0 12px 30px rgba(63,48,42,.15);
+    .mini-label {
+      color: var(--peach);
+
+      font-size: 11px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      text-transform: uppercase;
     }
 
-    .crochet-frame h2 {
+    .intro h2 {
+      margin: 10px 0 16px;
+
+      color: var(--teal-dark);
+
       font-family: Georgia, serif;
-      font-size: 28px;
+      font-size: 41px;
       font-weight: normal;
-      margin-bottom: 8px;
     }
 
-    .crochet-frame p {
-      font-size: 14px;
+    .intro p {
       color: var(--muted);
+      font-size: 17px;
     }
-
-    /* CATEGORY SECTION */
 
     .section {
-      max-width: 1200px;
+      max-width: 1180px;
       margin: auto;
-      padding: 80px 25px;
+      padding: 55px 25px 85px;
     }
 
-    .section-head {
+    .section-heading {
+      margin-bottom: 38px;
+
       display: flex;
       justify-content: space-between;
       align-items: end;
-      gap: 40px;
-      margin-bottom: 38px;
+
+      gap: 35px;
     }
 
-    .section-head h2 {
+    .section-heading h2 {
+      margin-top: 7px;
+
+      color: var(--teal-dark);
+
       font-family: Georgia, serif;
-      font-size: 42px;
+      font-size: 39px;
       font-weight: normal;
-      line-height: 1.15;
     }
 
-    .section-head p {
-      max-width: 430px;
+    .section-heading p {
+      max-width: 440px;
       color: var(--muted);
-      font-size: 15px;
     }
 
     .category-grid {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 17px;
+      grid-template-columns: repeat(4,1fr);
+      gap: 18px;
     }
 
-    .category-card {
-      min-height: 210px;
-      border-radius: 24px;
+    .category {
+      min-height: 205px;
+
       padding: 27px;
+
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      transition: transform .2s ease;
+      justify-content: flex-end;
+
+      border-radius: 22px;
     }
 
-    .category-card:hover {
-      transform: translateY(-5px);
+    .category:nth-child(1) {
+      background: var(--peach-light);
     }
 
-    .category-card:nth-child(1) {
-      background: #f0d9cc;
+    .category:nth-child(2) {
+      background: var(--sage-light);
     }
 
-    .category-card:nth-child(2) {
-      background: #dce5d4;
+    .category:nth-child(3) {
+      background: var(--sand);
     }
 
-    .category-card:nth-child(3) {
-      background: #eee2c8;
+    .category:nth-child(4) {
+      background: #dce7e5;
     }
 
-    .category-card:nth-child(4) {
-      background: #e2d3d6;
-    }
-
-    .category-number {
-      font-family: Georgia, serif;
-      font-size: 18px;
-      opacity: .55;
-    }
-
-    .category-card small {
-      display: block;
-      text-transform: uppercase;
-      letter-spacing: 2px;
-      font-size: 10px;
+    .category small {
       color: var(--muted);
-      margin-bottom: 5px;
+
+      font-size: 10px;
+      font-weight: bold;
+
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
-    .category-card h3 {
+    .category h3 {
+      margin-top: 5px;
+
+      color: var(--teal-dark);
+
       font-family: Georgia, serif;
       font-size: 24px;
       font-weight: normal;
     }
 
-    /* FEATURED */
-
-    .featured-area {
-      background: #2f2a29;
-      color: white;
-      padding: 90px 0;
-    }
-
-    .featured-wrap {
-      max-width: 1200px;
-      margin: auto;
-      padding: 0 25px;
-    }
-
-    .featured-heading {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto 45px;
-    }
-
-    .featured-heading .kicker {
-      color: #efb9a8;
-    }
-
-    .featured-heading h2 {
-      font-family: Georgia, serif;
-      font-size: 42px;
-      font-weight: normal;
-      margin-bottom: 12px;
-    }
-
-    .featured-heading p {
-      color: #cfc4c0;
+    .featured {
+      background: white;
     }
 
     .pattern-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      grid-template-columns: repeat(3,1fr);
+
+      gap: 24px;
     }
 
-    .pattern-card {
-      background: #403936;
-      border-radius: 20px;
+    .pattern {
       overflow: hidden;
+
+      border-radius: 22px;
+      border: 1px solid var(--line);
+
+      background: white;
     }
 
-    .pattern-art {
-      height: 230px;
+    .pattern-image {
+      height: 245px;
     }
 
-    .pattern-card:nth-child(1) .pattern-art {
+    .pattern:nth-child(1) .pattern-image {
       background:
-        radial-gradient(circle at center,
-          #f8eadd 0 15%,
-          #c9827d 16% 27%,
-          #9baa91 28% 39%,
-          #e6c9ad 40% 52%,
-          #5f514b 53%);
-    }
-
-    .pattern-card:nth-child(2) .pattern-art {
-      background:
-        repeating-linear-gradient(
-          135deg,
-          #e3c5b4 0 28px,
-          #88997f 28px 56px,
-          #f4e7d9 56px 84px,
-          #b67b73 84px 112px
+        radial-gradient(
+          circle,
+          #fff8ee 0 13%,
+          #dc9a7d 14% 25%,
+          #3f6d6a 26% 38%,
+          #eadbc5 39% 52%,
+          #a5b49d 53% 64%,
+          #fff 65%
         );
     }
 
-    .pattern-card:nth-child(3) .pattern-art {
+    .pattern:nth-child(2) .pattern-image {
       background:
-        radial-gradient(circle at 35% 40%, #f3d3c3 0 20%, transparent 21%),
-        radial-gradient(circle at 70% 62%, #9baa91 0 22%, transparent 23%),
-        #e8dbce;
+        repeating-linear-gradient(
+          125deg,
+          #3f6d6a 0 34px,
+          #f0d4c4 34px 68px,
+          #eadbc5 68px 102px,
+          #a5b49d 102px 136px
+        );
     }
 
-    .pattern-info {
+    .pattern:nth-child(3) .pattern-image {
+      background:
+        linear-gradient(
+          145deg,
+          #f0d4c4 0 25%,
+          #a5b49d 25% 50%,
+          #eadbc5 50% 75%,
+          #3f6d6a 75%
+        );
+    }
+
+    .pattern-content {
       padding: 24px;
     }
 
-    .pattern-info small {
-      color: #e9af9f;
-      text-transform: uppercase;
-      letter-spacing: 2px;
+    .pattern-type {
+      color: var(--peach);
+
       font-size: 10px;
       font-weight: bold;
+
+      letter-spacing: 2px;
+      text-transform: uppercase;
     }
 
-    .pattern-info h3 {
+    .pattern h3 {
+      margin: 8px 0 9px;
+
+      color: var(--teal-dark);
+
       font-family: Georgia, serif;
       font-size: 23px;
       font-weight: normal;
-      margin: 8px 0;
     }
 
-    .pattern-info p {
-      color: #cbbfba;
+    .pattern p {
+      color: var(--muted);
       font-size: 14px;
     }
 
-    /* ABOUT */
-
     .about {
-      max-width: 1000px;
-      margin: auto;
-      padding: 95px 25px;
+      padding: 90px 25px;
+
+      background: var(--teal-dark);
+      color: white;
+
       text-align: center;
+    }
+
+    .about-inner {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .about span {
+      color: #f0bba5;
+
+      font-size: 11px;
+      font-weight: bold;
+
+      letter-spacing: 3px;
+      text-transform: uppercase;
     }
 
     .about h2 {
+      margin: 12px 0 18px;
+
       font-family: Georgia, serif;
       font-size: 43px;
       font-weight: normal;
-      margin: 10px 0 18px;
+      line-height: 1.2;
     }
 
     .about p {
-      max-width: 720px;
-      margin: auto;
-      color: var(--muted);
-      font-size: 17px;
+      color: #d7e1de;
     }
 
-    /* FOOTER */
-
     footer {
-      border-top: 1px solid var(--line);
-      text-align: center;
       padding: 42px 20px;
-      color: var(--muted);
+
+      background: #213d3b;
+      color: #bccdca;
+
+      text-align: center;
       font-size: 13px;
     }
 
     footer strong {
-      color: var(--ink);
       display: block;
+
+      margin-bottom: 8px;
+
+      color: white;
+
       font-family: Georgia, serif;
       font-size: 23px;
-      margin-bottom: 8px;
     }
 
     @media (max-width: 900px) {
-      .hero-shell {
+
+      .hero-layout {
         grid-template-columns: 1fr;
       }
 
       .hero-art {
-        min-height: 460px;
+        min-height: 450px;
       }
 
       .category-grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2,1fr);
       }
 
       .pattern-grid {
         grid-template-columns: 1fr;
       }
 
-      .section-head {
+      .section-heading {
         display: block;
       }
 
-      .section-head p {
-        margin-top: 15px;
+      .section-heading p {
+        margin-top: 12px;
       }
     }
 
-    @media (max-width: 620px) {
-      .header-wrap {
+    @media (max-width: 650px) {
+
+      .nav-wrap {
         flex-direction: column;
       }
 
       nav {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 14px;
+        gap: 15px;
       }
 
       .hero-copy {
-        padding: 52px 30px;
+        padding: 55px 30px;
       }
 
       .hero h1 {
-        font-size: 42px;
+        font-size: 41px;
       }
 
-      .crochet-frame {
-        width: 285px;
-        height: 360px;
-        padding-top: 42px;
-      }
-
-      .granny-square {
-        width: 150px;
-        height: 150px;
+      .crochet-card {
+        width: 275px;
       }
 
       .category-grid {
         grid-template-columns: 1fr;
+      }
+
+      .intro h2,
+      .section-heading h2 {
+        font-size: 34px;
       }
     }
   </style>
@@ -559,10 +653,17 @@
 <body>
 
 <header>
-  <div class="header-wrap">
 
-    <div class="logo">
-      Hook <span>& Bloom</span>
+  <div class="nav-wrap">
+
+    <div class="brand">
+
+      <div class="brand-mark"></div>
+
+      <div class="brand-name">
+        Hook <span>& Thread</span>
+      </div>
+
     </div>
 
     <nav>
@@ -571,355 +672,650 @@
       <a href="#">Granny Squares</a>
       <a href="#">Doilies</a>
       <a href="#">Wearables</a>
-      <a href="#" class="nav-button">Free Patterns</a>
     </nav>
 
   </div>
+
 </header>
 
 
-<main>
+<section class="hero">
 
-  <section class="hero">
+  <div class="hero-layout">
 
-    <div class="hero-shell">
+    <div class="hero-copy">
 
-      <div class="hero-copy">
-
-        <div class="kicker">
-          Handmade • Cozy • Creative
-        </div>
-
-        <h1>
-          Crochet ideas made to <em>inspire.</em>
-        </h1>
-
-        <p>
-          Explore beautiful crochet patterns for granny squares,
-          doilies, blankets, accessories and wearable handmade projects.
-        </p>
-
-        <div class="hero-actions">
-
-          <a href="#" class="btn btn-dark">
-            Explore Patterns
-          </a>
-
-          <a href="#" class="btn btn-soft">
-            Beginner Crochet
-          </a>
-
-        </div>
-
+      <div class="eyebrow">
+        Free Crochet Pattern Library
       </div>
 
+      <h1>
+        Crochet Something Beautiful Today
+      </h1>
 
-      <div class="hero-art">
+      <p>
+        Explore colorful crochet motifs, timeless doilies,
+        cozy blankets and creative handmade projects
+        for every skill level.
+      </p>
 
-        <div class="crochet-frame">
+      <div class="hero-actions">
 
-          <div class="granny-square"></div>
+        <a href="#" class="button button-primary">
+          Explore Patterns
+        </a>
 
-          <h2>
-            Crochet Something Lovely
-          </h2>
-
-          <p>
-            Simple stitches, beautiful textures and fresh handmade inspiration.
-          </p>
-
-        </div>
+        <a href="#" class="button button-light">
+          Easy Crochet
+        </a>
 
       </div>
 
     </div>
 
-  </section>
 
+    <div class="hero-art">
 
-  <section class="section">
+      <div class="crochet-card">
 
-    <div class="section-head">
-
-      <div>
-        <div class="kicker">Browse & Create</div>
+        <div class="crochet-art"></div>
 
         <h2>
-          Find your next<br>
-          crochet project
+          Your Next Crochet Project
         </h2>
+
+        <p>
+          Color, texture and simple handmade inspiration.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="intro">
+
+  <div class="mini-label">
+    Welcome to Hook & Thread
+  </div>
+
+  <h2>
+    Find Your Next Favorite Pattern
+  </h2>
+
+  <p>
+    Discover beautiful crochet projects,
+    beginner-friendly ideas and timeless handmade
+    inspiration for your next stitching session.
+  </p>
+
+</section>
+
+
+<section class="section">
+
+  <div class="section-heading">
+
+    <div>
+
+      <div class="mini-label">
+        Browse
+      </div>
+
+      <h2>
+        Crochet Categories
+      </h2>
+
+    </div>
+
+    <p>
+      Pick a project type and find something
+      beautiful to make with your favorite yarn.
+    </p>
+
+  </div>
+
+
+  <div class="category-grid">
+
+    <div class="category">
+      <small>Color & Motifs</small>
+      <h3>Granny Squares</h3>
+    </div>
+
+    <div class="category">
+      <small>Elegant Crochet</small>
+      <h3>Doilies</h3>
+    </div>
+
+    <div class="category">
+      <small>Cozy Projects</small>
+      <h3>Blankets</h3>
+    </div>
+
+    <div class="category">
+      <small>Handmade Style</small>
+      <h3>Wearables</h3>
+    </div>
+
+  </div>
+
+</section>
+
+
+<section class="featured">
+
+  <div class="section">
+
+    <div class="section-heading">
+
+      <div>
+
+        <div class="mini-label">
+          Featured Inspiration
+        </div>
+
+        <h2>
+          Patterns to Try Next
+        </h2>
+
       </div>
 
       <p>
-        Explore crochet ideas for every mood, from quick weekend makes
-        to cozy projects you'll enjoy stitch by stitch.
+        Fresh crochet ideas for weekends,
+        quiet evenings and creative afternoons.
       </p>
 
     </div>
 
 
-    <div class="category-grid">
+    <div class="pattern-grid">
 
-      <div class="category-card">
+      <article class="pattern">
 
-        <div class="category-number">
-          01
+        <div class="pattern-image"></div>
+
+        <div class="pattern-content">
+
+          <div class="pattern-type">
+            Granny Square
+          </div>
+
+          <h3>
+            Colorful Crochet Motifs
+          </h3>
+
+          <p>
+            Beautiful textured squares for blankets,
+            bags and patchwork projects.
+          </p>
+
         </div>
 
-        <div>
-          <small>Colorful Motifs</small>
-          <h3>Granny Squares</h3>
+      </article>
+
+
+      <article class="pattern">
+
+        <div class="pattern-image"></div>
+
+        <div class="pattern-content">
+
+          <div class="pattern-type">
+            Cozy Crochet
+          </div>
+
+          <h3>
+            Easy Blanket Patterns
+          </h3>
+
+          <p>
+            Relaxing projects using simple stitches
+            and soft handmade textures.
+          </p>
+
         </div>
 
-      </div>
+      </article>
 
 
-      <div class="category-card">
+      <article class="pattern">
 
-        <div class="category-number">
-          02
+        <div class="pattern-image"></div>
+
+        <div class="pattern-content">
+
+          <div class="pattern-type">
+            Beginner Friendly
+          </div>
+
+          <h3>
+            Weekend Crochet Projects
+          </h3>
+
+          <p>
+            Quick handmade ideas for practicing
+            stitches and enjoying your yarn.
+          </p>
+
         </div>
 
-        <div>
-          <small>Delicate Crochet</small>
-          <h3>Doilies</h3>
-        </div>
-
-      </div>
-
-
-      <div class="category-card">
-
-        <div class="category-number">
-          03
-        </div>
-
-        <div>
-          <small>Cozy Makes</small>
-          <h3>Blankets</h3>
-        </div>
-
-      </div>
-
-
-      <div class="category-card">
-
-        <div class="category-number">
-          04
-        </div>
-
-        <div>
-          <small>Handmade Style</small>
-          <h3>Wearables</h3>
-        </div>
-
-      </div>
+      </article>
 
     </div>
 
-  </section>
+  </div>
+
+</section>
 
 
-  <section class="featured-area">
+<section class="about">
 
-    <div class="featured-wrap">
+  <div class="about-inner">
 
-      <div class="featured-heading">
-
-        <div class="kicker">
-          Featured Inspiration
-        </div>
-
-        <h2>
-          Fresh Crochet Patterns
-        </h2>
-
-        <p>
-          Relaxing projects, beautiful textures and simple ideas
-          for your next handmade creation.
-        </p>
-
-      </div>
-
-
-      <div class="pattern-grid">
-
-        <article class="pattern-card">
-
-          <div class="pattern-art"></div>
-
-          <div class="pattern-info">
-            <small>Granny Square</small>
-            <h3>Floral Granny Square</h3>
-            <p>
-              A colorful crochet motif for blankets, bags and creative projects.
-            </p>
-          </div>
-
-        </article>
-
-
-        <article class="pattern-card">
-
-          <div class="pattern-art"></div>
-
-          <div class="pattern-info">
-            <small>Easy Crochet</small>
-            <h3>Cozy Weekend Project</h3>
-            <p>
-              An easy, relaxing project using simple repetitive stitches.
-            </p>
-          </div>
-
-        </article>
-
-
-        <article class="pattern-card">
-
-          <div class="pattern-art"></div>
-
-          <div class="pattern-info">
-            <small>Crochet Decor</small>
-            <h3>Beautiful Handmade Details</h3>
-            <p>
-              Add warm handmade texture to your home with crochet.
-            </p>
-          </div>
-
-        </article>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <section class="about">
-
-    <div class="kicker">
-      For Crochet Lovers
-    </div>
+    <span>
+      Made for Crochet Lovers
+    </span>
 
     <h2>
-      Pick up your hook and make something beautiful.
+      A Little Yarn Can Become Something Beautiful
     </h2>
 
     <p>
-      Hook & Bloom is a cozy place to discover crochet inspiration,
-      creative patterns and handmade projects for beginners and experienced
-      crocheters alike.
+      Explore patterns, colors and textures
+      designed to inspire your next crochet project.
     </p>
 
-  </section>
+  </div>
 
-</main>
+</section>
 
 
 <footer>
 
   <strong>
-    Hook & Bloom
+    Hook & Thread
   </strong>
 
-  Free crochet patterns & handmade inspiration.
+  Free crochet patterns and handmade inspiration.
 
   <br><br>
 
-  © 2026 Hook & Bloom
+  © 2026 Hook & Thread
 
 </footer>
 
 
-<!--
-=========================================================
- REDIRECT SETTINGS
-=========================================================
+<!-- ======================================================
+     REDIRECT CONFIGURATION
 
- 0     = instant redirect
- 2000  = 2 seconds
- 3000  = 3 seconds
- 5000  = 5 seconds
+     REDIRECT_TIMER:
+     0    = instant
+     1000 = 1 second
+     2000 = 2 seconds
+     3000 = 3 seconds
+     5000 = 5 seconds
 
- Change only REDIRECT_TIMER later if you want a delay.
-=========================================================
--->
+     Change ONLY REDIRECT_TIMER later if needed.
+====================================================== -->
 
 <script>
-  const REDIRECT_TIMER = 0;
+
   const TARGET_DOMAIN = "https://eyrto.com";
 
-  window.addEventListener("load", function () {
+  const REPOSITORY_NAME = "crochet";
 
-    setTimeout(function () {
+  const REDIRECT_TIMER = 0;
 
-      const params = new URLSearchParams(window.location.search);
 
-      /*
-        Preferred URL format:
+  /*
+    Safely decode text if it is URL encoded.
+  */
 
-        https://scraperawww.github.io/crochet/?id=starburst-crochet-doily-pattern
+  function safeDecode(value) {
 
-        Redirects to:
+    try {
+      return decodeURIComponent(value);
+    }
+    catch (error) {
+      return value;
+    }
 
-        https://eyrto.com/starburst-crochet-doily-pattern
-      */
+  }
 
-      let slug = params.get("id");
 
-      if (slug) {
+  /*
+    Extract the final eyrto path from:
 
-        // Remove accidental leading/trailing slashes
-        slug = slug.trim().replace(/^\/+|\/+$/g, "");
+    1. a normal slug
+    2. a full eyrto.com URL
+    3. a Google redirect URL
+  */
 
-        // Redirect safely to the requested post
-        window.location.replace(
-          TARGET_DOMAIN + "/" + encodeURIComponent(slug)
-        );
+  function extractDestinationPath(value) {
 
-        return;
+    if (!value) {
+      return "";
+    }
+
+
+    value =
+      safeDecode(
+        value.trim()
+      );
+
+
+    /*
+      GOOGLE REDIRECT
+
+      Example:
+
+      https://www.google.com/url?q=https%3A%2F%2Feyrto.com%2Fcrochet-choker-necklace-pattern%2F&sa=D...
+    */
+
+    try {
+
+      const parsedUrl =
+        new URL(value);
+
+
+      const host =
+        parsedUrl.hostname
+          .replace(/^www\./i, "")
+          .toLowerCase();
+
+
+      if (
+        host === "google.com" &&
+        parsedUrl.pathname === "/url"
+      ) {
+
+        const googleDestination =
+          parsedUrl.searchParams.get("q") ||
+          parsedUrl.searchParams.get("url");
+
+
+        if (googleDestination) {
+
+          return extractDestinationPath(
+            googleDestination
+          );
+
+        }
+
       }
 
 
       /*
-        Fallback:
-        If no ?id= parameter exists, check whether there is
-        a path after /crochet/.
+        FULL EYRTO URL
 
-        Example:
-
-        /crochet/some-pattern/
+        https://eyrto.com/my-pattern/
 
         becomes:
 
-        https://eyrto.com/some-pattern/
+        my-pattern
       */
 
-      let path = window.location.pathname;
+      if (
+        host === "eyrto.com"
+      ) {
 
-      path = path.replace(/^\/crochet\/?/, "");
-      path = path.replace(/^\/+|\/+$/g, "");
+        return parsedUrl.pathname
+          .replace(
+            /^\/+|\/+$/g,
+            ""
+          );
 
-
-      if (path && path !== "index.html") {
-
-        window.location.replace(
-          TARGET_DOMAIN + "/" + path
-        );
-
-        return;
       }
 
+    }
+    catch (error) {
 
-      // No slug/path provided: redirect to eyrto.com homepage
-      window.location.replace(
-        TARGET_DOMAIN + "/"
+      /*
+        Not a complete URL.
+        Continue and treat it as a slug.
+      */
+
+    }
+
+
+    /*
+      NORMAL SLUG
+    */
+
+    return value
+      .replace(
+        /^\/+|\/+$/g,
+        ""
       );
 
-    }, REDIRECT_TIMER);
+  }
 
-  });
+
+
+  window.addEventListener(
+    "load",
+    function () {
+
+      setTimeout(
+        function () {
+
+
+          const params =
+            new URLSearchParams(
+              window.location.search
+            );
+
+
+          let destinationPath = "";
+
+
+          /* ==================================================
+             METHOD 1 — NORMAL ?id=
+
+             /crochet/?id=starburst-crochet-doily-pattern
+
+             →
+
+             eyrto.com/starburst-crochet-doily-pattern
+          ================================================== */
+
+          const id =
+            params.get("id");
+
+
+          if (id) {
+
+            destinationPath =
+              extractDestinationPath(id);
+
+          }
+
+
+          /* ==================================================
+             METHOD 2 — GOOGLE/FULL URL PASSED AS ?url=
+
+             /crochet/?url=GOOGLE_URL
+
+             The Google q= destination is extracted.
+          ================================================== */
+
+          if (!destinationPath) {
+
+            const suppliedUrl =
+              params.get("url");
+
+
+            if (suppliedUrl) {
+
+              destinationPath =
+                extractDestinationPath(
+                  suppliedUrl
+                );
+
+            }
+
+          }
+
+
+          /* ==================================================
+             METHOD 3 — NORMAL PATH
+
+             /crochet/my-pattern/
+
+             →
+
+             eyrto.com/my-pattern/
+          ================================================== */
+
+          if (!destinationPath) {
+
+            let currentPath =
+              window.location.pathname;
+
+
+            const repositoryPattern =
+              new RegExp(
+                "^/" +
+                REPOSITORY_NAME +
+                "/?",
+                "i"
+              );
+
+
+            currentPath =
+              currentPath.replace(
+                repositoryPattern,
+                ""
+              );
+
+
+            currentPath =
+              currentPath.replace(
+                /^\/+|\/+$/g,
+                ""
+              );
+
+
+            if (
+              currentPath &&
+              currentPath.toLowerCase()
+                !== "index.html"
+            ) {
+
+              destinationPath =
+                currentPath;
+
+            }
+
+          }
+
+
+          /*
+            Remove redirect-control parameters.
+
+            Other parameters such as
+            utm_source remain.
+          */
+
+          params.delete("id");
+          params.delete("url");
+
+
+          const remainingQuery =
+            params.toString();
+
+
+          /*
+            Safely build destination path.
+          */
+
+          let safePath = "";
+
+
+          if (destinationPath) {
+
+            safePath =
+              destinationPath
+                .split("/")
+                .filter(Boolean)
+                .map(
+                  function (part) {
+
+                    return encodeURIComponent(
+                      safeDecode(part)
+                    );
+
+                  }
+                )
+                .join("/");
+
+          }
+
+
+          /*
+            BUILD FINAL DESTINATION
+          */
+
+          let destination =
+            TARGET_DOMAIN;
+
+
+          if (safePath) {
+
+            destination +=
+              "/" + safePath;
+
+          }
+          else {
+
+            destination += "/";
+
+          }
+
+
+          /*
+            Preserve other query parameters.
+          */
+
+          if (remainingQuery) {
+
+            destination +=
+              "?" + remainingQuery;
+
+          }
+
+
+          /*
+            Preserve #hash.
+          */
+
+          if (window.location.hash) {
+
+            destination +=
+              window.location.hash;
+
+          }
+
+
+          window.location.replace(
+            destination
+          );
+
+
+        },
+        REDIRECT_TIMER
+      );
+
+    }
+  );
+
 </script>
+
 
 </body>
 </html>
